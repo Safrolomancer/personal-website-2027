@@ -4,35 +4,239 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Safrolo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
     <header class="header">
+        <a class="logo" href="#">Safrolo</a>
         <nav class="nav">
-            <a href="index.html">About me</a>
-            <a href="projects.html">Projects</a>
-            <a href="experience.html">Experience</a>
+            <a href="#About">About me</a>
+            <a href="#Block2">Projects</a>
+            <a href="#Block3">Experience</a>
+            <a href="#Block4">Stack</a>
+            <a href="#contact">Contact</a>
         </nav>
     </header>
 
     <main>
         <div id="MainBlock">
-            
+
             <div class="col col-left">
-                <div class="block tall" id="About"> </div>
-                <div class="block square" id="Block3"></div>
+                <div class="block tall" id="About">
+                    <p class="hi">hi, I'm Matvii.</p>
+                    <p class="intro">
+                        I'm a <s>software engineer</s> <s>rocket scientist</s> Software Systems Development
+                        student at SETU, Waterford. I'm drawn to anything that measures the world:
+                        a telescope, a model rocket in flight, a trained model that leaks more than it should.
+                    </p>
+                    <ul class="log">
+                        <li><span class="log-date">2025</span>moved to Waterford, started at SETU</li>
+                        <li><span class="log-date">feb 2026</span>7th of 18 at the CISPA Trustworthy AI championship, Stockholm</li>
+                        <li><span class="log-date">2026</span>2nd place, solo, at the SETU Capture the Flag</li>
+                        <li><span class="log-date">sep 2026</span>founded SETU Aerospace &amp; Rocketry Society</li>
+                    </ul>
+                    <p class="now"><span class="now-label">right now</span>building Project Phoenix, a telescope, and flight-data software for our IIRC 2027 rocket.</p>
+                    <a class="say-hi" href="mailto:m.g.krylovua@gmail.com">say hi →</a>
+                </div>
+                <div class="block square" id="Block3">
+                    <div class="block-head">
+                        <h2 class="block-title">Experience</h2>
+                        <a class="block-link" href="https://ie.linkedin.com/in/matvii-krylov-600332374" target="_blank" rel="noopener">LinkedIn ↗</a>
+                    </div>
+                    <ol class="timeline">
+                        <li class="timeline-item current">
+                            <span class="timeline-date">2026 — now</span>
+                            <span class="timeline-role">Founder &amp; Chairperson, Rocketry Team Lead</span>
+                            <span class="timeline-place">SETU Aerospace &amp; Rocketry Society, Waterford</span>
+                            <ul class="timeline-points">
+                                <li>Founded the society and lead its committee, planning and recruitment.</li>
+                                <li>Leading the rocketry team building a rocket for IIRC 2027.</li>
+                                <li>Project Phoenix: restoring a 20-inch Dobsonian telescope with Shibumi Ltd for public lectures.</li>
+                            </ul>
+                        </li>
+                        <li class="timeline-item">
+                            <span class="timeline-date">2025 — 2026</span>
+                            <span class="timeline-role">Website Assistant, Front-End Support Intern</span>
+                            <span class="timeline-place">Association of Ukrainian Ports (Ukrport), Odesa</span>
+                            <ul class="timeline-points">
+                                <li>Maintained the official website and kept its content up to date.</li>
+                                <li>Handled front-end fixes and routine web updates with the team.</li>
+                            </ul>
+                        </li>
+                    </ol>
+                    <h3 class="sub-title">Competitions</h3>
+                    <ul class="results">
+                        <li class="result">
+                            <span class="result-place">2nd</span>
+                            <span class="result-event">SETU Capture the Flag<span class="result-meta">Waterford, 2026 · solo</span></span>
+                        </li>
+                        <li class="result">
+                            <span class="result-place">7th<small>/18</small></span>
+                            <span class="result-event">CISPA European Championship in Trustworthy AI<span class="result-meta">Stockholm, 2026 · team</span></span>
+                        </li>
+                        <li class="result">
+                            <span class="result-place">9th</span>
+                            <span class="result-event">ZeroDays CTF, Open Category<span class="result-meta">Dublin, 2026 · team</span></span>
+                        </li>
+                    </ul>
+                    <h3 class="sub-title">Education</h3>
+                    <ul class="edu">
+                        <li class="edu-item">
+                            <span class="edu-date">2025 — 2029</span>
+                            <span class="edu-text"><span class="edu-title">BSc Software Systems Development</span>South East Technological University, Waterford</span>
+                        </li>
+                        <li class="edu-item">
+                            <span class="edu-date">2022 — 2026</span>
+                            <span class="edu-text"><span class="edu-title">Public Administration</span>National Technological University, Odesa</span>
+                        </li>
+                        <li class="edu-item">
+                            <span class="edu-date">2023 — 2025</span>
+                            <span class="edu-text"><span class="edu-title">German Literature &amp; Linguistics</span>Handwerkskammer Ulm, Germany</span>
+                        </li>
+                        <li class="edu-item">
+                            <span class="edu-date">cert</span>
+                            <span class="edu-text"><span class="edu-title">Red Hat System Administration</span>Red Hat</span>
+                        </li>
+                    </ul>
+                </div>
             </div>
-           
+
             <div class="col col-right">
-                <div class="block tall" id="Block2"></div>
-                <div class="block square" id="Block4"></div>
+                <div class="block tall" id="Block2">
+                    <div class="block-head">
+                        <h2 class="block-title">Projects <span class="count">06</span></h2>
+                        <a class="block-link" href="https://github.com/Safrolomancer" target="_blank" rel="noopener">GitHub ↗</a>
+                    </div>
+                    <div class="filters">
+                        <button type="button" class="filter active" data-filter="all">All</button>
+                        <button type="button" class="filter" data-filter="rocketry">Rocketry</button>
+                        <button type="button" class="filter" data-filter="ai">AI</button>
+                        <button type="button" class="filter" data-filter="games">Games</button>
+                        <button type="button" class="filter" data-filter="uni">Uni</button>
+                        <button type="button" class="filter" data-filter="learning">Learning</button>
+                    </div>
+                    <ul class="projects">
+                        <li class="project-item featured" data-cat="rocketry" data-lang="java">
+                            <a class="project" href="https://github.com/Safrolomancer/rocket-flight-analysis" target="_blank" rel="noopener">
+                                <span class="project-num">01</span>
+                                <span class="project-label">Main project</span>
+                                <span class="project-name">rocket-flight-analysis</span>
+                                <span class="project-desc">Software for analysing our rocket's flight data for IIRC 2027: telemetry, atmospheric observations and measurement uncertainty.</span>
+                                <span class="project-tags"><span class="tag">rocketry</span><span class="tag">telemetry</span><span class="tag">IIRC 2027</span></span>
+                                <span class="project-lang"><span class="dot" style="background:#b07219"></span>Java</span>
+                                <span class="project-arrow">↗</span>
+                            </a>
+                        </li>
+                        <li class="project-item" data-cat="ai" data-lang="python">
+                            <a class="project" href="https://github.com/Safrolomancer/cispa-stockholm-2026" target="_blank" rel="noopener">
+                                <span class="project-num">02</span>
+                                <span class="project-name">cispa-stockholm-2026</span>
+                                <span class="project-desc">CISPA European Championship in Trustworthy AI, Stockholm. 7th of 18. ML privacy, model attribution and numerical robustness.</span>
+                                <span class="project-lang"><span class="dot" style="background:#3572A5"></span>Python</span>
+                                <span class="project-arrow">↗</span>
+                            </a>
+                        </li>
+                        <li class="project-item" data-cat="learning" data-lang="fortran">
+                            <a class="project" href="https://github.com/Safrolomancer/fortran-learning" target="_blank" rel="noopener">
+                                <span class="project-num">03</span>
+                                <span class="project-name">fortran-learning</span>
+                                <span class="project-desc">Fortran lessons, exercises and notes.</span>
+                                <span class="project-lang"><span class="dot" style="background:#734F96"></span>Fortran</span>
+                                <span class="project-arrow">↗</span>
+                            </a>
+                        </li>
+                        <li class="project-item" data-cat="games" data-lang="java">
+                            <a class="project" href="https://github.com/Safrolomancer/barotrauma-supply-helper" target="_blank" rel="noopener">
+                                <span class="project-num">04</span>
+                                <span class="project-name">barotrauma-supply-helper</span>
+                                <span class="project-desc">Console planner for Barotrauma purchases and crew hires.</span>
+                                <span class="project-lang"><span class="dot" style="background:#b07219"></span>Java</span>
+                                <span class="project-arrow">↗</span>
+                            </a>
+                        </li>
+                        <li class="project-item" data-cat="uni" data-lang="kotlin">
+                            <a class="project" href="https://github.com/Safrolomancer/Pub-Tracker" target="_blank" rel="noopener">
+                                <span class="project-num">05</span>
+                                <span class="project-name">Pub-Tracker</span>
+                                <span class="project-desc">University project for the Software Development Tools module at SETU.</span>
+                                <span class="project-lang"><span class="dot" style="background:#A97BFF"></span>Kotlin</span>
+                                <span class="project-arrow">↗</span>
+                            </a>
+                        </li>
+                        <li class="project-item" data-cat="games" data-lang="lua">
+                            <a class="project" href="https://github.com/Safrolomancer/supply-tablet" target="_blank" rel="noopener">
+                                <span class="project-num">06</span>
+                                <span class="project-name">supply-tablet</span>
+                                <span class="project-desc">Barotrauma mod: an in-game tablet for planning purchases.</span>
+                                <span class="project-lang"><span class="dot" style="background:#5a6cff"></span>Lua</span>
+                                <span class="project-arrow">↗</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="block square" id="Block4">
+                    <div class="block-head">
+                        <h2 class="block-title">Stack</h2>
+                        <span class="block-hint">hover a language to find the project</span>
+                    </div>
+                    <ul class="stack">
+                        <li class="stack-item" data-lang="java">
+                            <span class="stack-name"><span class="dot" style="background:#b07219"></span>Java</span>
+                        </li>
+                        <li class="stack-item" data-lang="kotlin">
+                            <span class="stack-name"><span class="dot" style="background:#A97BFF"></span>Kotlin</span>
+                        </li>
+                        <li class="stack-item" data-lang="python">
+                            <span class="stack-name"><span class="dot" style="background:#3572A5"></span>Python</span>
+                        </li>
+                        <li class="stack-item" data-lang="javascript">
+                            <span class="stack-name"><span class="dot" style="background:#f1e05a"></span>JavaScript</span>
+                        </li>
+                        <li class="stack-item" data-lang="lua">
+                            <span class="stack-name"><span class="dot" style="background:#5a6cff"></span>Lua</span>
+                        </li>
+                        <li class="stack-item" data-lang="fortran">
+                            <span class="stack-name"><span class="dot" style="background:#734F96"></span>Fortran <span class="stack-badge">learning</span></span>
+                        </li>
+                    </ul>
+                    <div class="chip-groups">
+                        <div class="chip-group">
+                            <span class="chip-label">Web</span>
+                            <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">React</span></div>
+                        </div>
+                        <div class="chip-group">
+                            <span class="chip-label">Data</span>
+                            <div class="chips"><span class="chip">SQL</span><span class="chip">MySQL</span></div>
+                        </div>
+                        <div class="chip-group">
+                            <span class="chip-label">Tools</span>
+                            <div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">IntelliJ IDEA</span><span class="chip">Gradle</span><span class="chip">JUnit 5</span></div>
+                        </div>
+                        <div class="chip-group">
+                            <span class="chip-label">Infra &amp; design</span>
+                            <div class="chips"><span class="chip">Linux</span><span class="chip">AWS</span><span class="chip">Figma</span></div>
+                        </div>
+                    </div>
+                    <p class="spoken"><span class="spoken-label">speaks</span>English · German · Russian</p>
+                </div>
             </div>
         </div>
     </main>
 
-    <footer class="footer"></footer>
+    <footer class="footer" id="contact">
+        <span class="footer-name">Matvii Krylov</span>
+        <nav class="footer-links">
+            <a href="mailto:m.g.krylovua@gmail.com">m.g.krylovua@gmail.com</a>
+            <a href="https://ie.linkedin.com/in/matvii-krylov-600332374" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/Safrolomancer" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+        <span class="footer-updated">last updated: dec 2026</span>
+    </footer>
 
     <script src="js/main.js"></script>
 </body>
