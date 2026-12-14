@@ -7,15 +7,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: SamKirkland/FTP-Deploy-Action@v4.3.5
-        with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          protocol: ftps
-          security: loose
-          server-dir: ./domains/safrolo.com/public_html/
-          exclude: |
-            **/.git*
-            **/.git*/**
-            README.md
+      - name: Deploy via rsync
+        env:
+          SSH_KEY: ${{ secrets.SSH_KEY }}
+        run: |
+          mkdir -p ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+          ssh-keyscan -p 65002 82.29.157.185 >> ~/.ssh/known_hosts
+          rsync -avz --delete --exclude='.git*' --exclude='README.md' -e "ssh -p 65002" ./ u322151800@82.29.157.185:domains/safrolo.com/public_html/
